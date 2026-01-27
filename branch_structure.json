@@ -1,0 +1,15 @@
+{
+  "default_branch": "master",
+  "branches": [
+    "master",
+    "vercel/react-server-components-cve-vu-744je9"
+  ],
+  "parent": {
+    "master": null,
+    "vercel/react-server-components-cve-vu-744je9": "master"
+  },
+  "order": [
+    "master",
+    "vercel/react-server-components-cve-vu-744je9"
+  ]
+}
